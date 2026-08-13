@@ -1,9 +1,3 @@
-Absolutely. Since this repository is going to be part of your **TEAL India AI/ML Engineer application**, I would make the README look like an **actual ML engineering project**, not a student-project README.
-
-One important rule: I will **not put claims in the README that your current notebook has not demonstrated**. The current verified results are based on your 6.36M+ transaction experiment, including the XGBoost baseline and its precision/recall/ROC-AUC results. We'll add PR-AUC, threshold optimization, inference benchmarking, etc. after we improve the notebook.
-
-Use the following as your **current Version 1 README**.
-
 ---
 
 # `README.md`
